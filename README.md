@@ -28,10 +28,13 @@ And in `package.json`:
 ```json
 {
     "scripts": {
-        "lint": "oxlint --deny-warnings"
+        "lint": "oxlint --deny-warnings",
+        "lint:fix": "oxlint --fix --deny-warnings"
     }
 }
 ```
+
+`lint:fix` fixes what can be fixed safely, like missing braces or `import type`, and reports the rest.
 
 | Config  | For                  |
 | ------- | -------------------- |
