@@ -1,6 +1,6 @@
 {
     "name": "@caidant/oxlint-config",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "Apache-2.0",
     "description": "The Oxlint configuration of Caidant",
     "repository": {
@@ -27,7 +27,7 @@
         "oxlint": "^1.100.0"
     },
     "devDependencies": {
-        "@caidant/prettier": "^1.0.0",
+        "@caidant/prettier": "^1.0.1",
         "oxlint": "^1.100.0",
         "prettier": "^3.10.3"
     },
